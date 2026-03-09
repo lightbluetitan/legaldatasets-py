@@ -1,0 +1,17 @@
+site_name: legaldatasets
+site_description: A curated collection of legal, criminal justice, and political datasets for data analysis, statistical modeling, and machine learning research in Python.
+site_author: Renzo Caceres Rossi
+
+theme:
+  name: material
+  language: en
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  palette:
+    scheme: default
+    primary: brown
+    accent: amber
+
+nav:
+  - Home: index.md
+  - Examples: examples.md
